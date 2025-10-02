@@ -1,0 +1,66 @@
+@import '../styles/variables';
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-4;
+}
+
+.login-card {
+  background: white;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-xl;
+  padding: $spacing-8;
+  width: 100%;
+  max-width: 420px;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: $spacing-8;
+
+  h1 {
+    font-size: $font-size-3xl;
+    font-weight: 700;
+    color: $gray-900;
+    margin-bottom: $spacing-2;
+    background: linear-gradient(135deg, $primary 0%, $secondary 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  p {
+    color: $gray-600;
+    font-size: $font-size-base;
+  }
+}
+
+.login-form {
+  margin-bottom: $spacing-6;
+}
+
+.login-footer {
+  text-align: center;
+  padding-top: $spacing-6;
+  border-top: 1px solid $gray-200;
+
+  p {
+    color: $gray-600;
+    font-size: $font-size-sm;
+  }
+}

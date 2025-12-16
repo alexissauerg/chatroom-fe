@@ -24,10 +24,7 @@
     h1 {
       font-size: $font-size-2xl;
       font-weight: 700;
-      background: linear-gradient(135deg, $primary 0%, $secondary 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      color: $primary;
     }
   }
 
@@ -114,7 +111,7 @@
 
   &.own-message {
     align-self: flex-end;
-    background: linear-gradient(135deg, $primary 0%, $secondary 100%);
+    background: $primary;
     color: white;
     border: none;
 
@@ -227,7 +224,7 @@
 
   .btn-send {
     padding: $spacing-3 $spacing-6;
-    background: linear-gradient(135deg, $primary 0%, $secondary 100%);
+    background: $primary;
     color: white;
     border: none;
     border-radius: $radius-lg;

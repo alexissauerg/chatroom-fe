@@ -8,7 +8,7 @@
 
 body {
   font-family: $font-family;
-  background: linear-gradient(135deg, $primary 0%, $secondary 100%);
+  background: $primary;
   min-height: 100vh;
   color: $gray-900;
   line-height: 1.6;
@@ -21,7 +21,7 @@ body {
 .btn-primary {
   width: 100%;
   padding: $spacing-3 $spacing-4;
-  background: linear-gradient(135deg, $primary 0%, $secondary 100%);
+  background: $primary;
   color: white;
   border: none;
   border-radius: $radius-lg;
